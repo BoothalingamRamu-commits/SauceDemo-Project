@@ -1,0 +1,9 @@
+@echo off
+echo Installing dependencies...
+call npm install
+
+echo Installing Playwright browsers...
+call npx playwright install --with-deps
+
+echo Running SauceDemo test suite...
+call npx playwright test
